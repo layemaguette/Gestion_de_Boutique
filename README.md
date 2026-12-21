@@ -1,1 +1,1 @@
-# Gestion_de_Boutique (version_Maguette)
+# Gestion_de_Boutique
