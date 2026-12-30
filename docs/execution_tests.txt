@@ -1,0 +1,15 @@
+test_ct1_connexion_valide (tests.test_boutique.TestBoutique.test_ct1_connexion_valide) ... ok
+test_ct2_mauvais_mot_de_passe (tests.test_boutique.TestBoutique.test_ct2_mauvais_mot_de_passe) ... ok
+test_ct3_ajout_produit_valide (tests.test_boutique.TestBoutique.test_ct3_ajout_produit_valide) ... ok
+test_ct4_prix_negatif_refuse (tests.test_boutique.TestBoutique.test_ct4_prix_negatif_refuse) ... ok
+test_ct5_entree_stock_valide (tests.test_boutique.TestBoutique.test_ct5_entree_stock_valide) ... ok
+test_ct6_entree_quantite_invalide (tests.test_boutique.TestBoutique.test_ct6_entree_quantite_invalide) ... ok
+test_ct7_total_vente (tests.test_boutique.TestBoutique.test_ct7_total_vente) ... ok
+test_ct7b_vente_decremente_stock (tests.test_boutique.TestBoutique.test_ct7b_vente_decremente_stock) ... ok
+test_ct8_stock_insuffisant (tests.test_boutique.TestBoutique.test_ct8_stock_insuffisant) ... ok
+test_ct9_alerte_stock_bas (tests.test_boutique.TestBoutique.test_ct9_alerte_stock_bas) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK
