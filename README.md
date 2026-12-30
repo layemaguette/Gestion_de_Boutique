@@ -1,5 +1,5 @@
 # Gestion_de_Boutique - UCAB L3
-# Gestion_de_Boutique - UCAB L3
+
 
 Projet tutoré : règles métier d'une boutique en Python, vérifiées par des tests unitaires.
 
