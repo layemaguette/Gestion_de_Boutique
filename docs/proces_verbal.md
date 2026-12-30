@@ -2,7 +2,11 @@
 
 - Date : 30/12/2026
 - Version testée : branche main, commit 18f9857
-- Participants : []
+- Participants : [Maguette Laye Ndiaye
+Ndeye Fatou Gueye
+Sokhna Niang
+Amadou Ndiaye 
+Ndiongue Gueye]
 
 ## Résultats
 | Tests exécutés | Réussis | Échoués |
@@ -15,7 +19,7 @@
 
 ## Décision (cocher)
 - [ ] Recette acceptée
-- [ ] Recette acceptée avec réserves
+- [ x] Recette acceptée avec réserves
 - [ ] Recette refusée
 
 Réserves : 
