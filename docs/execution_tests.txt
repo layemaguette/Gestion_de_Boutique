@@ -1,15 +1,16 @@
-test_ct1_connexion_valide (tests.test_boutique.TestBoutique.test_ct1_connexion_valide) ... ok
-test_ct2_mauvais_mot_de_passe (tests.test_boutique.TestBoutique.test_ct2_mauvais_mot_de_passe) ... ok
-test_ct3_ajout_produit_valide (tests.test_boutique.TestBoutique.test_ct3_ajout_produit_valide) ... ok
-test_ct4_prix_negatif_refuse (tests.test_boutique.TestBoutique.test_ct4_prix_negatif_refuse) ... ok
-test_ct5_entree_stock_valide (tests.test_boutique.TestBoutique.test_ct5_entree_stock_valide) ... ok
-test_ct6_entree_quantite_invalide (tests.test_boutique.TestBoutique.test_ct6_entree_quantite_invalide) ... ok
-test_ct7_total_vente (tests.test_boutique.TestBoutique.test_ct7_total_vente) ... ok
-test_ct7b_vente_decremente_stock (tests.test_boutique.TestBoutique.test_ct7b_vente_decremente_stock) ... ok
-test_ct8_stock_insuffisant (tests.test_boutique.TestBoutique.test_ct8_stock_insuffisant) ... ok
-test_ct9_alerte_stock_bas (tests.test_boutique.TestBoutique.test_ct9_alerte_stock_bas) ... ok
+Commit 18f9857 - python -m pytest -v (30/12/2026, Python 3.13)
+collecting ... collected 11 items
 
-----------------------------------------------------------------------
-Ran 10 tests in 0.002s
+tests/test_alerte.py::test_alerte_stock_bas[4-True] PASSED               [  9%]
+tests/test_alerte.py::test_alerte_stock_bas[5-True] PASSED               [ 18%]
+tests/test_alerte.py::test_alerte_stock_bas[6-False] PASSED              [ 27%]
+tests/test_boutique.py::test_produit_valide PASSED                       [ 36%]
+tests/test_boutique.py::test_produit_prix_negatif PASSED                 [ 45%]
+tests/test_connexion.py::test_connexion_valide PASSED                    [ 54%]
+tests/test_connexion.py::test_connexion_mauvais_mdp PASSED               [ 63%]
+tests/test_stock.py::test_entree_valide PASSED                           [ 72%]
+tests/test_stock.py::test_entree_quantite_nulle PASSED                   [ 81%]
+tests/test_total_vente.py::test_total_vente PASSED                       [ 90%]
+tests/test_total_vente.py::test_total_vente_quantite_invalide PASSED     [100%]
 
-OK
+============================== 11 passed in 0.03s ==============================
